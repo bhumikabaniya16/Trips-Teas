@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>GlobeTrotter | Create Trip</title>
+  <link rel="stylesheet" href="create-trip.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h2>🌍 GlobeTrotter</h2>
+    <button onclick="logout()">Logout</button>
+  </header>
+
+  <!-- Form Container -->
+  <main class="container">
+    <div class="form-card">
+      <h1>Create New Trip</h1>
+
+      <form id="tripForm">
+        <input type="text" id="tripName" placeholder="Trip Name" required>
+
+        <div class="date-group">
+          <div>
+            <label>Start Date</label>
+            <input type="date" id="startDate" required>
+          </div>
+
+          <div>
+            <label>End Date</label>
+            <input type="date" id="endDate" required>
+          </div>
+        </div>
+
+        <textarea id="description" placeholder="Trip Description (optional)"></textarea>
+
+        <button type="submit">Create Trip</button>
+      </form>
+
+      <div id="error"></div>
+    </div>
+  </main>
+
+  <script src="create-trip.js"></script>
+</body>
+</html>

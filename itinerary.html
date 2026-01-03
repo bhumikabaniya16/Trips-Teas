@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>GlobeTrotter | Itinerary Builder</title>
+  <link rel="stylesheet" href="itinerary.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h2>🌍 GlobeTrotter</h2>
+    <button onclick="logout()">Logout</button>
+  </header>
+
+  <!-- Main -->
+  <main class="container">
+
+    <!-- Left Panel -->
+    <div class="add-stop-card glass">
+      <h2>➕ Add City</h2>
+
+      <form id="stopForm">
+        <input type="text" id="cityName" placeholder="City Name" required>
+
+        <div class="date-group">
+          <input type="date" id="startDate" required>
+          <input type="date" id="endDate" required>
+        </div>
+
+        <button type="submit">Add to Itinerary</button>
+      </form>
+
+      <div id="error"></div>
+    </div>
+
+    <!-- Right Panel -->
+    <div class="stops-card glass">
+      <h2>🗺️ Trip Itinerary</h2>
+
+      <div id="stopsList">
+        <p class="empty">No cities added yet</p>
+      </div>
+
+      <!-- Total Budget -->
+      <div class="total-budget">
+        <h3>Total Trip Budget</h3>
+        <p>₹ <span id="totalBudget">0</span></p>
+      </div>
+
+      <!-- Chart -->
+      <div class="chart-container">
+        <canvas id="budgetChart"></canvas>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="itinerary.js"></script>
+</body>
+</html>
+
+      

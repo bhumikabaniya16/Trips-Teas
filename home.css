@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Background */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Navbar */
+.navbar {
+  background: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.navbar h2 {
+  color: #333;
+}
+
+.navbar button {
+  padding: 8px 16px;
+  background: #e53e3e;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Main container */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+/* Card */
+.welcome-card {
+  background: white;
+  max-width: 500px;
+  width: 100%;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+.welcome-card h1 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.welcome-card p {
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+.actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.actions button {
+  padding: 12px 20px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.primary {
+  background: #667eea;
+  color: white;
+}
+
+.primary:hover {
+  background: #5a67d8;
+}
+
+.secondary {
+  background: #edf2f7;
+  color: #333;
+}
+
+.secondary:hover {
+  background: #e2e8f0;
+}

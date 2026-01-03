@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>GlobeTrotter | My Trips</title>
+  <link rel="stylesheet" href="trips.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h2>🌍 GlobeTrotter</h2>
+    <button onclick="logout()">Logout</button>
+  </header>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <h1>My Trips</h1>
+    <button class="primary">+ Plan New Trip</button>
+  </section>
+
+  <!-- Trips Grid -->
+  <section class="trips-container">
+
+    <!-- Trip Card -->
+    <div class="trip-card">
+      <h3>Goa Vacation</h3>
+      <p>📅 12 Jun 2026 – 18 Jun 2026</p>
+      <p>📍 3 Cities</p>
+      <p class="budget">💰 ₹25,000</p>
+
+      <div class="card-actions">
+        <button class="view">View</button>
+        <button class="delete">Delete</button>
+      </div>
+    </div>
+
+    <!-- Trip Card -->
+    <div class="trip-card">
+      <h3>Europe Trip</h3>
+      <p>📅 01 Aug 2026 – 15 Aug 2026</p>
+      <p>📍 5 Cities</p>
+      <p class="budget">💰 ₹1,20,000</p>
+
+      <div class="card-actions">
+        <button class="view" onclick="window.location.href='itinerary.html'">
+     View</button>
+        <button class="delete">Delete</button>
+      </div>
+    </div>
+
+  </section>
+
+  <script src="trips.js"></script>
+</body>
+</html>
